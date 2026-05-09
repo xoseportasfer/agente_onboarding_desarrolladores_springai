@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: spring-ai-onboarding
+  main:
+    web-application-type: none
+  ai:
+    ollama:
+      chat:
+        model: mistral
+        options:
+          temperature: 0.0
+
+onboarding:
+  workflow:
+    recursion-limit: 30
+    max-retries-per-agent: 1
+    phases:
+      - mapeador_de_estructura
+      - analista_de_puntos_entrada
+      - redactor_guia_bienvenida
+    output-file: resultados_agente_onboarding_desarrolladores.md
+    default-repo-url: https://github.com/xoseportasfer/xestor_reputacion_dixital
